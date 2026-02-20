@@ -1,0 +1,247 @@
+CSS
+/* --- Base Styles & Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.8;
+    color: #222222; 
+    background-color: #ffffff; 
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* --- Sticky Navigation --- */
+header {
+    background-color: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(5px); 
+    padding: 1rem 5%;
+    border-bottom: 1px solid #eaeaea; 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #111;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8b7355; 
+}
+
+/* --- Hero Section --- */
+#hero {
+    background-color: #ffffff;
+    padding: 100px 20px;
+    text-align: center;
+    border-bottom: 1px solid #eaeaea;
+}
+
+#hero h1 {
+    font-size: 2.8rem;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+#hero p {
+    color: #555;
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    background-color: #ffffff;
+    color: #111;
+    border: 1px solid #111;
+    text-decoration: none;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #111;
+    color: #ffffff;
+}
+
+/* --- About / Details Section --- */
+.info-section {
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.info-section h2 {
+    font-weight: normal;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.details-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detail-card {
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #eaeaea; 
+}
+
+.detail-card h3 {
+    font-weight: normal;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: #8b7355;
+    margin-bottom: 10px;
+}
+
+/* --- The Walk (Stations) --- */
+#the-walk {
+    padding: 60px 0;
+}
+
+#the-walk h2 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.walk-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.station {
+    padding: 20px 0;
+    scroll-margin-top: 100px; 
+}
+
+.station-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.station-number {
+    color: #8b7355;
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.station h3 {
+    font-weight: normal;
+    font-size: 1.8rem;
+    color: #111;
+}
+
+.station-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+    border: 1px solid #eaeaea; 
+}
+
+.station-text p {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* NEW: In-Person Activity Styling */
+.station-activity {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fafafa; /* Very subtle off-white */
+    border-left: 3px solid #8b7355; /* Highlights the section without cluttering it */
+}
+
+.station-activity h4 {
+    font-family: sans-serif; /* Contrasts slightly with the main Georgia font */
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.station-activity p {
+    margin-bottom: 0;
+    font-style: italic; /* Makes it feel like an instruction */
+    color: #555;
+}
+
+.station-divider {
+    border: 0;
+    height: 1px;
+    background-color: #eaeaea;
+    margin: 50px 0;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    border-top: 1px solid #eaeaea;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* --- Tablet/Desktop Media Query --- */
+@media (min-width: 768px) {
+    .details-grid {
+        flex-direction: row;
+        justify-content: center;
+    }
+    .detail-card {
+        width: 45%;
+    }
+}
